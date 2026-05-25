@@ -15,8 +15,8 @@ public class DBConnection {
                     "encrypt=true;" +
                     "trustServerCertificate=true;";
 
-    private static final String USER = "hospital_user";
-    private static final String PASSWORD = "12345";
+    private static final String USER = "your_db_username";
+    private static final String PASSWORD = "your_db_password";
 
     private DBConnection() {
         try {
